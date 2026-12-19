@@ -1,0 +1,482 @@
+[
+  {
+    "id": "C01",
+    "name": "Ayesha Zafar",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "gold",
+    "interests": [
+      "bbq",
+      "desserts",
+      "haircut"
+    ]
+  },
+  {
+    "id": "C02",
+    "name": "Bilal Butt",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "platinum",
+    "interests": [
+      "desserts",
+      "brownies",
+      "ethnic wear"
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "Zainab Butt",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "gold",
+    "interests": [
+      "desserts",
+      "brownies",
+      "burgers"
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "Hamza Butt",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "gold",
+    "interests": [
+      "desserts",
+      "brownies",
+      "fitness"
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "Fatima Nawaz",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "platinum",
+    "interests": [
+      "fitness",
+      "desserts",
+      "chai"
+    ]
+  },
+  {
+    "id": "C06",
+    "name": "Usman Khan",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "gold",
+    "interests": [
+      "grooming",
+      "pastries",
+      "desserts"
+    ]
+  },
+  {
+    "id": "C07",
+    "name": "Hira Sheikh",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "gold",
+    "interests": [
+      "desserts",
+      "brownies",
+      "haircut"
+    ]
+  },
+  {
+    "id": "C08",
+    "name": "Saad Mirza",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "gold",
+    "interests": [
+      "desserts",
+      "brownies",
+      "biryani"
+    ]
+  },
+  {
+    "id": "C09",
+    "name": "Mahnoor Ahmed",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "classic",
+    "interests": [
+      "salon",
+      "skincare",
+      "fitness"
+    ]
+  },
+  {
+    "id": "C10",
+    "name": "Ali Siddiqui",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "gold",
+    "interests": [
+      "salon",
+      "skincare",
+      "brunch"
+    ]
+  },
+  {
+    "id": "C11",
+    "name": "Sana Butt",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "classic",
+    "interests": [
+      "salon",
+      "skincare",
+      "biryani"
+    ]
+  },
+  {
+    "id": "C12",
+    "name": "Fawad Mirza",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "platinum",
+    "interests": [
+      "salon",
+      "skincare",
+      "pilates"
+    ]
+  },
+  {
+    "id": "C13",
+    "name": "Areeba Raza",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "classic",
+    "interests": [
+      "salon",
+      "skincare",
+      "grooming"
+    ]
+  },
+  {
+    "id": "C14",
+    "name": "Taha Raza",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "classic",
+    "interests": [
+      "salon",
+      "skincare",
+      "brunch"
+    ]
+  },
+  {
+    "id": "C15",
+    "name": "Nimra Sheikh",
+    "city": "Lahore",
+    "area": "Bahria Town",
+    "membership_tier": "platinum",
+    "interests": [
+      "brunch",
+      "chai",
+      "salon"
+    ]
+  },
+  {
+    "id": "C16",
+    "name": "Hassan Chaudhry",
+    "city": "Lahore",
+    "area": "MM Alam Road",
+    "membership_tier": "classic",
+    "interests": [
+      "salon",
+      "skincare",
+      "brunch"
+    ]
+  },
+  {
+    "id": "C17",
+    "name": "Eman Abbasi",
+    "city": "Lahore",
+    "area": "DHA Phase 6",
+    "membership_tier": "gold",
+    "interests": [
+      "salon",
+      "skincare",
+      "burgers"
+    ]
+  },
+  {
+    "id": "C18",
+    "name": "Omar Qureshi",
+    "city": "Lahore",
+    "area": "MM Alam Road",
+    "membership_tier": "gold",
+    "interests": [
+      "chai",
+      "salon",
+      "biryani"
+    ]
+  },
+  {
+    "id": "C19",
+    "name": "Kiran Mirza",
+    "city": "Lahore",
+    "area": "DHA Phase 6",
+    "membership_tier": "classic",
+    "interests": [
+      "chai",
+      "salon",
+      "pastries"
+    ]
+  },
+  {
+    "id": "C20",
+    "name": "Danish Chaudhry",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "classic",
+    "interests": [
+      "grooming",
+      "burgers",
+      "chai"
+    ]
+  },
+  {
+    "id": "C21",
+    "name": "Iqra Tariq",
+    "city": "Lahore",
+    "area": "DHA Phase 5",
+    "membership_tier": "classic",
+    "interests": [
+      "skincare",
+      "haircut",
+      "burgers"
+    ]
+  },
+  {
+    "id": "C22",
+    "name": "Salman Khan",
+    "city": "Lahore",
+    "area": "Gulberg",
+    "membership_tier": "classic",
+    "interests": [
+      "pilates",
+      "salon",
+      "pastries"
+    ]
+  },
+  {
+    "id": "C23",
+    "name": "Laiba Sheikh",
+    "city": "Lahore",
+    "area": "MM Alam Road",
+    "membership_tier": "gold",
+    "interests": [
+      "desserts",
+      "skincare",
+      "chai"
+    ]
+  },
+  {
+    "id": "C24",
+    "name": "Ahsan Nawaz",
+    "city": "Lahore",
+    "area": "Johar Town",
+    "membership_tier": "classic",
+    "interests": [
+      "haircut",
+      "brunch",
+      "brownies"
+    ]
+  },
+  {
+    "id": "C25",
+    "name": "Maryam Abbasi",
+    "city": "Karachi",
+    "area": "DHA Phase 6",
+    "membership_tier": "platinum",
+    "interests": [
+      "brunch",
+      "pilates",
+      "chai"
+    ]
+  },
+  {
+    "id": "C26",
+    "name": "Farhan Ahmed",
+    "city": "Karachi",
+    "area": "Bahadurabad",
+    "membership_tier": "gold",
+    "interests": [
+      "fitness",
+      "skincare",
+      "grooming"
+    ]
+  },
+  {
+    "id": "C27",
+    "name": "Sadia Qureshi",
+    "city": "Karachi",
+    "area": "Zamzama",
+    "membership_tier": "gold",
+    "interests": [
+      "desserts",
+      "skincare",
+      "haircut"
+    ]
+  },
+  {
+    "id": "C28",
+    "name": "Junaid Khan",
+    "city": "Karachi",
+    "area": "Clifton",
+    "membership_tier": "gold",
+    "interests": [
+      "skincare",
+      "pilates",
+      "haircut"
+    ]
+  },
+  {
+    "id": "C29",
+    "name": "Anam Raza",
+    "city": "Karachi",
+    "area": "Bahadurabad",
+    "membership_tier": "gold",
+    "interests": [
+      "biryani",
+      "brownies",
+      "chai"
+    ]
+  },
+  {
+    "id": "C30",
+    "name": "Rehan Qureshi",
+    "city": "Karachi",
+    "area": "Clifton",
+    "membership_tier": "classic",
+    "interests": [
+      "brownies",
+      "bbq",
+      "grooming"
+    ]
+  },
+  {
+    "id": "C31",
+    "name": "Amna Nawaz",
+    "city": "Karachi",
+    "area": "PECHS",
+    "membership_tier": "classic",
+    "interests": [
+      "bbq",
+      "grooming",
+      "pilates"
+    ]
+  },
+  {
+    "id": "C32",
+    "name": "Waleed Khan",
+    "city": "Karachi",
+    "area": "Zamzama",
+    "membership_tier": "gold",
+    "interests": [
+      "pizza",
+      "bbq",
+      "burgers"
+    ]
+  },
+  {
+    "id": "C33",
+    "name": "Hania Butt",
+    "city": "Karachi",
+    "area": "PECHS",
+    "membership_tier": "classic",
+    "interests": [
+      "pastries",
+      "fitness",
+      "salon"
+    ]
+  },
+  {
+    "id": "C34",
+    "name": "Zeeshan Tariq",
+    "city": "Islamabad",
+    "area": "F-6 Markaz",
+    "membership_tier": "platinum",
+    "interests": [
+      "salon",
+      "ethnic wear",
+      "pilates"
+    ]
+  },
+  {
+    "id": "C35",
+    "name": "Rida Tariq",
+    "city": "Islamabad",
+    "area": "F-7 Markaz",
+    "membership_tier": "classic",
+    "interests": [
+      "coffee",
+      "burgers",
+      "brownies"
+    ]
+  },
+  {
+    "id": "C36",
+    "name": "Kamran Hussain",
+    "city": "Islamabad",
+    "area": "Blue Area",
+    "membership_tier": "gold",
+    "interests": [
+      "haircut",
+      "brownies",
+      "desserts"
+    ]
+  },
+  {
+    "id": "C37",
+    "name": "Mehwish Abbasi",
+    "city": "Islamabad",
+    "area": "F-7 Markaz",
+    "membership_tier": "platinum",
+    "interests": [
+      "street food",
+      "bbq",
+      "fitness"
+    ]
+  },
+  {
+    "id": "C38",
+    "name": "Nabeel Siddiqui",
+    "city": "Islamabad",
+    "area": "F-7 Markaz",
+    "membership_tier": "classic",
+    "interests": [
+      "pastries",
+      "salon",
+      "haircut"
+    ]
+  },
+  {
+    "id": "C39",
+    "name": "Bushra Siddiqui",
+    "city": "Islamabad",
+    "area": "E-7",
+    "membership_tier": "classic",
+    "interests": [
+      "brunch",
+      "ethnic wear",
+      "skincare"
+    ]
+  },
+  {
+    "id": "C40",
+    "name": "Arsalan Abbasi",
+    "city": "Islamabad",
+    "area": "E-7",
+    "membership_tier": "platinum",
+    "interests": [
+      "bbq",
+      "ethnic wear",
+      "desserts"
+    ]
+  }
+]

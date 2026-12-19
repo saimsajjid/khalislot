@@ -1,0 +1,114 @@
+# KhaliSlot — AI Rescue Agent for Bogo Liv
+
+**DevFest Pakistan '26 · Theme 02: AI Agents for Merchant Growth**
+
+Turn unsold bakery stock and cancelled appointment slots into margin-safe flash revenue in seconds — using a **Gemini-powered voice & text agent** with strict Python guardrails and a minimal **Google Material 3** demo UI (plus optional WhatsApp webhooks).
+
+---
+
+## The Problem
+
+At closing time, bakeries, cafés, and salons face permanent losses:
+- Do nothing → leftover food goes stale (**Rs. 0 revenue**, sunk cost wasted).
+- Post an unguarded *"50% OFF"* blast → sells **below cost floor**, annoys full-price regulars, and oversells inventory.
+
+## How KhaliSlot Solves It
+
+1. **Voice or text intake** (English, Urdu, or Roman Urdu):
+   > *"Yaar 10 fudge brownies bach gaye hain, 6pm se 9pm tak"*
+2. **Deterministic Margin Guard (Python, never LLM math):**
+   - Computes **Rs. at risk** vs. recoverable revenue.
+   - Enforces a hard **`<= 50%` discount cap** and never drops below the item's `cost_floor`.
+3. **Privacy-safe local targeting:**
+   - Scores repeat buyers, 30-day lapsed regulars, and category fans.
+   - Returns **aggregate group counts only** — **zero customer names ever exposed**.
+4. **Human-in-the-loop approval & live tweaks:**
+   - Owner adjusts discount, quantity, or time window (*"Discount max 20% rakho"*).
+   - Nothing goes live until explicit approval.
+5. **Closed-loop automation:**
+   - Generates bilingual **Roman Urdu + English** offer copy and unique voucher codes (`CHAI-XXXX`).
+   - **Slow uptake:** auto-expands audience radius and nudges discount strictly inside the approved margin floor.
+   - **Sold out (`0` remaining):** auto-closes the offer to prevent overselling and sends a final recovered revenue receipt.
+
+---
+
+## Architecture
+
+- **Model decides, code does the math:** `google-genai` (`gemini-3.5-flash-lite` with fallback to `gemini-3.1-flash-lite` and `gemini-2.5-flash-lite`) calls typed Python functions in `app/tools.py`.
+- **No database required:** Consistent JSON datasets live in `data/`.
+- **Minimal Google Material 3 UI (`static/index.html`):** Chat-first workspace with voice recorder, live Rescue Card, **interactive Bogo Liv customer phone mockup**, and collapsible verified tool-call trace.
+- **WhatsApp-ready backend (`app/whatsapp.py`):** Includes webhook adapters for **Meta WhatsApp Cloud API** (`/webhook/whatsapp`), **Twilio WhatsApp Sandbox** (`/webhook/twilio`), and an optional self-hosted `whatsapp-web.js` bridge (`/webhook/wwebjs` + `scripts/khalislot_hook.js`).
+
+```text
+app/
+  main.py          # FastAPI server, REST API & WhatsApp webhooks
+  agent.py         # Gemini native voice/text function-calling loop
+  tools.py         # Deterministic pricing, Margin Guard, privacy & auto-close logic
+  whatsapp.py      # Meta Cloud API, Twilio & wwebjs adapters
+  data_store.py    # Thread-safe JSON store
+data/
+  merchants.json   # 20 Pakistani merchants (Lahore, Karachi, Islamabad)
+  offers.json      # 50 Bogo Liv style offers
+  customers.json   # 40 synthetic customer profiles
+  redemptions.json # 300 redemptions over 90 days
+  catalog.json     # Perishable items & bookable slots with cost floors
+  campaigns.json   # Active/closed rescue campaigns
+static/
+  index.html       # Single-file Material 3 UI + interactive customer phone mockup
+scripts/
+  seed_data.py     # Re-generate consistent mock data
+  khalislot_hook.js # Optional isolated whatsapp-web.js group hook
+```
+
+---
+
+## Quick Start
+
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Configure environment
+cp .env.example .env
+# Add your GEMINI_API_KEY in .env (never commit .env)
+
+# 3. Run the app
+uvicorn app.main:app --reload
+```
+
+Open **http://127.0.0.1:8000**.
+
+### Re-seeding Mock Data (Optional)
+
+```bash
+python scripts/seed_data.py
+```
+
+---
+
+## Environment Variables
+
+See `.env.example`:
+
+- `GEMINI_API_KEY` — required for the Gemini agent.
+- `GEMINI_MODEL` — defaults to `gemini-3.5-flash-lite`.
+- `WHATSAPP_VERIFY_TOKEN`, `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_PHONE_NUMBER_ID` — optional Meta WhatsApp Cloud API webhook setup.
+- `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_WHATSAPP_FROM` — optional Twilio WhatsApp Sandbox setup.
+
+---
+
+## Demo Flow (90 Seconds)
+
+1. Click **`10 leftover brownies`** (or speak into the mic).
+2. Inspect **Rs. at risk**, **Margin Guard**, and **anonymous reach** on the right card.
+3. Type **`Discount max 20% rakho`** to watch it re-plan within your cap.
+4. Click **`Approve & launch`** → preview updates live on the **Bogo Liv Customer Phone**.
+5. Click **`Simulate slow uptake (auto-expand)`** to trigger autonomous escalation.
+6. Tap **`Claim`** inside the customer phone mockup (reveals voucher `CHAI-XXXX`), then **`Sell out · Auto-stop`** to auto-close at `0` remaining.
+
+---
+
+## Notes
+
+- All merchant, customer, and redemption records in `data/` are **synthetic mock data** generated by `scripts/seed_data.py`.
+- Never commit `.env` or API tokens (`.env` is excluded in `.gitignore`).

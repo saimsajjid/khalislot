@@ -1,0 +1,386 @@
+[
+  {
+    "id": "CAT01",
+    "merchant_id": "M01",
+    "name": "Fudge Brownie Box (2pc)",
+    "aliases": [
+      "brownie",
+      "brownies",
+      "fudge brownie",
+      "chocolate brownie",
+      "desert",
+      "dessert"
+    ],
+    "kind": "perishable",
+    "unit_price": 600,
+    "cost_floor": 320,
+    "default_closing_time": "21:00",
+    "category": "desserts",
+    "unit_label": "boxes"
+  },
+  {
+    "id": "CAT02",
+    "merchant_id": "M01",
+    "name": "Almond Croissant",
+    "aliases": [
+      "croissant",
+      "croissants",
+      "pastry",
+      "pastries",
+      "bakery"
+    ],
+    "kind": "perishable",
+    "unit_price": 450,
+    "cost_floor": 230,
+    "default_closing_time": "21:00",
+    "category": "pastries",
+    "unit_label": "pcs"
+  },
+  {
+    "id": "CAT03",
+    "merchant_id": "M01",
+    "name": "Lotus Cheesecake Slice",
+    "aliases": [
+      "cheesecake",
+      "cake",
+      "lotus cake",
+      "cake slice"
+    ],
+    "kind": "perishable",
+    "unit_price": 750,
+    "cost_floor": 400,
+    "default_closing_time": "21:00",
+    "category": "desserts",
+    "unit_label": "slices"
+  },
+  {
+    "id": "CAT04",
+    "merchant_id": "M02",
+    "name": "Hydra Glow Facial Slot (60 min)",
+    "aliases": [
+      "facial",
+      "hydra facial",
+      "slot",
+      "slots",
+      "appointment",
+      "skin"
+    ],
+    "kind": "slot",
+    "unit_price": 5500,
+    "cost_floor": 3000,
+    "default_closing_time": "20:00",
+    "category": "skincare",
+    "unit_label": "slots"
+  },
+  {
+    "id": "CAT05",
+    "merchant_id": "M02",
+    "name": "Blow-Dry & Styling Slot",
+    "aliases": [
+      "blowdry",
+      "blow-dry",
+      "hair",
+      "styling",
+      "salon slot"
+    ],
+    "kind": "slot",
+    "unit_price": 2800,
+    "cost_floor": 1500,
+    "default_closing_time": "20:00",
+    "category": "salon",
+    "unit_label": "slots"
+  },
+  {
+    "id": "CAT06",
+    "merchant_id": "M02",
+    "name": "Express Mani-Pedi Slot",
+    "aliases": [
+      "mani",
+      "pedi",
+      "manipedi",
+      "nails",
+      "manicure",
+      "pedicure"
+    ],
+    "kind": "slot",
+    "unit_price": 3200,
+    "cost_floor": 1700,
+    "default_closing_time": "20:00",
+    "category": "salon",
+    "unit_label": "slots"
+  },
+  {
+    "id": "CAT07",
+    "merchant_id": "M03",
+    "name": "Smoked Malai Boti Platter",
+    "aliases": [
+      "malai boti",
+      "bbq",
+      "platter",
+      "boti",
+      "tikka",
+      "dinner"
+    ],
+    "kind": "perishable",
+    "unit_price": 1800,
+    "cost_floor": 980,
+    "default_closing_time": "23:30",
+    "category": "bbq",
+    "unit_label": "platters"
+  },
+  {
+    "id": "CAT08",
+    "merchant_id": "M03",
+    "name": "Chicken Biryani Handi",
+    "aliases": [
+      "biryani",
+      "handi",
+      "rice",
+      "lunch"
+    ],
+    "kind": "perishable",
+    "unit_price": 1200,
+    "cost_floor": 640,
+    "default_closing_time": "23:00",
+    "category": "biryani",
+    "unit_label": "handis"
+  },
+  {
+    "id": "CAT09",
+    "merchant_id": "M04",
+    "name": "Cold Brew Bottle (300ml)",
+    "aliases": [
+      "coffee",
+      "cold brew",
+      "latte",
+      "brew"
+    ],
+    "kind": "perishable",
+    "unit_price": 650,
+    "cost_floor": 340,
+    "default_closing_time": "22:00",
+    "category": "coffee",
+    "unit_label": "bottles"
+  },
+  {
+    "id": "CAT10",
+    "merchant_id": "M04",
+    "name": "Blueberry Muffin",
+    "aliases": [
+      "muffin",
+      "muffins",
+      "pastry",
+      "cupcake"
+    ],
+    "kind": "perishable",
+    "unit_price": 420,
+    "cost_floor": 220,
+    "default_closing_time": "22:00",
+    "category": "pastries",
+    "unit_label": "pcs"
+  },
+  {
+    "id": "CAT11",
+    "merchant_id": "M05",
+    "name": "Lunch Thali Table",
+    "aliases": [
+      "table",
+      "tables",
+      "lunch",
+      "thali",
+      "seat",
+      "seats"
+    ],
+    "kind": "slot",
+    "unit_price": 2400,
+    "cost_floor": 1300,
+    "default_closing_time": "16:30",
+    "category": "bbq",
+    "unit_label": "tables"
+  },
+  {
+    "id": "CAT12",
+    "merchant_id": "M06",
+    "name": "Evening HIIT Class Spot",
+    "aliases": [
+      "hiit",
+      "class",
+      "gym",
+      "workout",
+      "fitness",
+      "spot",
+      "pass"
+    ],
+    "kind": "slot",
+    "unit_price": 1800,
+    "cost_floor": 950,
+    "default_closing_time": "21:00",
+    "category": "fitness",
+    "unit_label": "spots"
+  },
+  {
+    "id": "CAT13",
+    "merchant_id": "M07",
+    "name": "Weekend Lawn Kurta (Last Sizes)",
+    "aliases": [
+      "kurta",
+      "pret",
+      "dress",
+      "shirt",
+      "outfit",
+      "clothes"
+    ],
+    "kind": "perishable",
+    "unit_price": 4800,
+    "cost_floor": 2650,
+    "default_closing_time": "21:30",
+    "category": "ethnic wear",
+    "unit_label": "pcs"
+  },
+  {
+    "id": "CAT14",
+    "merchant_id": "M08",
+    "name": "Keratin Express Slot",
+    "aliases": [
+      "keratin",
+      "hair",
+      "salon",
+      "slot",
+      "treatment"
+    ],
+    "kind": "slot",
+    "unit_price": 6500,
+    "cost_floor": 3600,
+    "default_closing_time": "20:00",
+    "category": "salon",
+    "unit_label": "slots"
+  },
+  {
+    "id": "CAT15",
+    "merchant_id": "M09",
+    "name": "Smash Burger Combo",
+    "aliases": [
+      "burger",
+      "burgers",
+      "combo",
+      "beef",
+      "fries"
+    ],
+    "kind": "perishable",
+    "unit_price": 1450,
+    "cost_floor": 780,
+    "default_closing_time": "23:30",
+    "category": "burgers",
+    "unit_label": "combos"
+  },
+  {
+    "id": "CAT16",
+    "merchant_id": "M10",
+    "name": "Fresh Cinnamon Roll Box (4pc)",
+    "aliases": [
+      "cinnamon",
+      "roll",
+      "rolls",
+      "box",
+      "bakery",
+      "dessert"
+    ],
+    "kind": "perishable",
+    "unit_price": 980,
+    "cost_floor": 520,
+    "default_closing_time": "21:30",
+    "category": "pastries",
+    "unit_label": "boxes"
+  },
+  {
+    "id": "CAT17",
+    "merchant_id": "M14",
+    "name": "Chai & Paratha Evening Combo",
+    "aliases": [
+      "chai",
+      "paratha",
+      "tea",
+      "snack",
+      "combo"
+    ],
+    "kind": "perishable",
+    "unit_price": 550,
+    "cost_floor": 290,
+    "default_closing_time": "22:00",
+    "category": "chai",
+    "unit_label": "combos"
+  },
+  {
+    "id": "CAT18",
+    "merchant_id": "M15",
+    "name": "Executive Haircut & Beard Slot",
+    "aliases": [
+      "haircut",
+      "beard",
+      "grooming",
+      "slot",
+      "trim"
+    ],
+    "kind": "slot",
+    "unit_price": 2200,
+    "cost_floor": 1150,
+    "default_closing_time": "21:00",
+    "category": "grooming",
+    "unit_label": "slots"
+  },
+  {
+    "id": "CAT19",
+    "merchant_id": "M18",
+    "name": "Wood-Fired Margherita (Large)",
+    "aliases": [
+      "pizza",
+      "margherita",
+      "slice",
+      "pie"
+    ],
+    "kind": "perishable",
+    "unit_price": 1950,
+    "cost_floor": 1020,
+    "default_closing_time": "23:30",
+    "category": "pizza",
+    "unit_label": "pizzas"
+  },
+  {
+    "id": "CAT20",
+    "merchant_id": "M19",
+    "name": "Assorted Cupcake Box (6pc)",
+    "aliases": [
+      "cupcake",
+      "cupcakes",
+      "box",
+      "cake",
+      "dessert",
+      "sweet"
+    ],
+    "kind": "perishable",
+    "unit_price": 1400,
+    "cost_floor": 750,
+    "default_closing_time": "21:00",
+    "category": "desserts",
+    "unit_label": "boxes"
+  },
+  {
+    "id": "CAT21",
+    "merchant_id": "M20",
+    "name": "LED Brightening Session",
+    "aliases": [
+      "skin",
+      "led",
+      "facial",
+      "clinic",
+      "slot",
+      "session"
+    ],
+    "kind": "slot",
+    "unit_price": 4800,
+    "cost_floor": 2600,
+    "default_closing_time": "19:30",
+    "category": "skincare",
+    "unit_label": "slots"
+  }
+]

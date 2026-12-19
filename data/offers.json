@@ -1,0 +1,803 @@
+[
+  {
+    "id": "O01",
+    "merchant_id": "M01",
+    "title": "Buy 1 Get 1 Fudge Brownie Box",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 900
+  },
+  {
+    "id": "O02",
+    "merchant_id": "M01",
+    "title": "30% Off Artisan Coffee & Pastry",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 800
+  },
+  {
+    "id": "O03",
+    "merchant_id": "M02",
+    "title": "Free Beard Trim with Executive Haircut",
+    "type": "free_item",
+    "value": 700,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 1800
+  },
+  {
+    "id": "O04",
+    "merchant_id": "M02",
+    "title": "30% Off Hydra Facial Slot",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 4500
+  },
+  {
+    "id": "O05",
+    "merchant_id": "M03",
+    "title": "Free Mint Margarita Pitcher",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O06",
+    "merchant_id": "M03",
+    "title": "Buy 1 Get 1 Main Course",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2200
+  },
+  {
+    "id": "O07",
+    "merchant_id": "M04",
+    "title": "Buy 1 Get 1 Fudge Brownie Box",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 900
+  },
+  {
+    "id": "O08",
+    "merchant_id": "M04",
+    "title": "30% Off Artisan Coffee & Pastry",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 800
+  },
+  {
+    "id": "O09",
+    "merchant_id": "M05",
+    "title": "25% Off Family Platter",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 3000
+  },
+  {
+    "id": "O10",
+    "merchant_id": "M05",
+    "title": "Free Mint Margarita Pitcher",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O11",
+    "merchant_id": "M06",
+    "title": "Free Protein Shake with Trial Class",
+    "type": "free_item",
+    "value": 600,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 1800
+  },
+  {
+    "id": "O12",
+    "merchant_id": "M06",
+    "title": "25% Off Personal Training Pack",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 6000
+  },
+  {
+    "id": "O13",
+    "merchant_id": "M07",
+    "title": "20% Off Pret Collection",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 4000
+  },
+  {
+    "id": "O14",
+    "merchant_id": "M07",
+    "title": "Buy 1 Get 1 Summer Stole",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2800
+  },
+  {
+    "id": "O15",
+    "merchant_id": "M08",
+    "title": "30% Off Hydra Facial Slot",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 4500
+  },
+  {
+    "id": "O16",
+    "merchant_id": "M08",
+    "title": "Buy 1 Get 1 Blow-Dry & Styling",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O17",
+    "merchant_id": "M09",
+    "title": "Free Mint Margarita Pitcher",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O18",
+    "merchant_id": "M09",
+    "title": "25% Off Family Platter",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 3000
+  },
+  {
+    "id": "O19",
+    "merchant_id": "M10",
+    "title": "Free Iced Latte with Brunch Platter",
+    "type": "free_item",
+    "value": 550,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "min_bill": 1500
+  },
+  {
+    "id": "O20",
+    "merchant_id": "M10",
+    "title": "Buy 1 Get 1 Fudge Brownie Box",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 900
+  },
+  {
+    "id": "O21",
+    "merchant_id": "M11",
+    "title": "Free Gift Wrapping & Tote",
+    "type": "free_item",
+    "value": 800,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 5000
+  },
+  {
+    "id": "O22",
+    "merchant_id": "M11",
+    "title": "20% Off Pret Collection",
+    "type": "percent_off",
+    "value": 20,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "min_bill": 4000
+  },
+  {
+    "id": "O23",
+    "merchant_id": "M12",
+    "title": "25% Off Personal Training Pack",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 6000
+  },
+  {
+    "id": "O24",
+    "merchant_id": "M12",
+    "title": "Buy 1 Get 1 Day Pass",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 1500
+  },
+  {
+    "id": "O25",
+    "merchant_id": "M13",
+    "title": "Free Mint Margarita Pitcher",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O26",
+    "merchant_id": "M13",
+    "title": "25% Off Family Platter",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 3000
+  },
+  {
+    "id": "O27",
+    "merchant_id": "M14",
+    "title": "Free Iced Latte with Brunch Platter",
+    "type": "free_item",
+    "value": 550,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 1500
+  },
+  {
+    "id": "O28",
+    "merchant_id": "M14",
+    "title": "30% Off Artisan Coffee & Pastry",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 800
+  },
+  {
+    "id": "O29",
+    "merchant_id": "M15",
+    "title": "30% Off Hydra Facial Slot",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "min_bill": 4500
+  },
+  {
+    "id": "O30",
+    "merchant_id": "M15",
+    "title": "Buy 1 Get 1 Blow-Dry & Styling",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O31",
+    "merchant_id": "M16",
+    "title": "Free Protein Shake with Trial Class",
+    "type": "free_item",
+    "value": 600,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "min_bill": 1800
+  },
+  {
+    "id": "O32",
+    "merchant_id": "M16",
+    "title": "25% Off Personal Training Pack",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 6000
+  },
+  {
+    "id": "O33",
+    "merchant_id": "M17",
+    "title": "Buy 1 Get 1 Summer Stole",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 2800
+  },
+  {
+    "id": "O34",
+    "merchant_id": "M17",
+    "title": "Free Gift Wrapping & Tote",
+    "type": "free_item",
+    "value": 800,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 5000
+  },
+  {
+    "id": "O35",
+    "merchant_id": "M18",
+    "title": "25% Off Family Platter",
+    "type": "percent_off",
+    "value": 25,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 3000
+  },
+  {
+    "id": "O36",
+    "merchant_id": "M18",
+    "title": "Buy 1 Get 1 Main Course",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "min_bill": 2200
+  },
+  {
+    "id": "O37",
+    "merchant_id": "M19",
+    "title": "30% Off Artisan Coffee & Pastry",
+    "type": "percent_off",
+    "value": 30,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 800
+  },
+  {
+    "id": "O38",
+    "merchant_id": "M19",
+    "title": "Free Iced Latte with Brunch Platter",
+    "type": "free_item",
+    "value": 550,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 1500
+  },
+  {
+    "id": "O39",
+    "merchant_id": "M20",
+    "title": "Buy 1 Get 1 Blow-Dry & Styling",
+    "type": "bogo",
+    "value": 50,
+    "membership_tier": "platinum",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 2500
+  },
+  {
+    "id": "O40",
+    "merchant_id": "M20",
+    "title": "Free Beard Trim with Executive Haircut",
+    "type": "free_item",
+    "value": 700,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "min_bill": 1800
+  },
+  {
+    "id": "O41",
+    "merchant_id": "M01",
+    "title": "Free Iced Latte with Brunch Platter (Happy Hour)",
+    "type": "free_item",
+    "value": 550,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 1300
+  },
+  {
+    "id": "O42",
+    "merchant_id": "M02",
+    "title": "Free Beard Trim with Executive Haircut (Happy Hour)",
+    "type": "free_item",
+    "value": 700,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 1600
+  },
+  {
+    "id": "O43",
+    "merchant_id": "M03",
+    "title": "Free Mint Margarita Pitcher (Happy Hour)",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 2300
+  },
+  {
+    "id": "O44",
+    "merchant_id": "M04",
+    "title": "Free Iced Latte with Brunch Platter (Happy Hour)",
+    "type": "free_item",
+    "value": 550,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 1300
+  },
+  {
+    "id": "O45",
+    "merchant_id": "M05",
+    "title": "Free Mint Margarita Pitcher (Happy Hour)",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 2300
+  },
+  {
+    "id": "O46",
+    "merchant_id": "M06",
+    "title": "Free Protein Shake with Trial Class (Happy Hour)",
+    "type": "free_item",
+    "value": 600,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 1600
+  },
+  {
+    "id": "O47",
+    "merchant_id": "M07",
+    "title": "Free Gift Wrapping & Tote (Happy Hour)",
+    "type": "free_item",
+    "value": 800,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 4800
+  },
+  {
+    "id": "O48",
+    "merchant_id": "M08",
+    "title": "Free Beard Trim with Executive Haircut (Happy Hour)",
+    "type": "free_item",
+    "value": 700,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 1600
+  },
+  {
+    "id": "O49",
+    "merchant_id": "M09",
+    "title": "Free Mint Margarita Pitcher (Happy Hour)",
+    "type": "free_item",
+    "value": 650,
+    "membership_tier": "classic",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 2300
+  },
+  {
+    "id": "O50",
+    "merchant_id": "M10",
+    "title": "Free Iced Latte with Brunch Platter (Happy Hour)",
+    "type": "free_item",
+    "value": 550,
+    "membership_tier": "gold",
+    "valid_days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu"
+    ],
+    "min_bill": 1300
+  }
+]

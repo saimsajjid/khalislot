@@ -1,0 +1,142 @@
+[
+  {
+    "id": "M01",
+    "name": "Chai & Crumb Bakery",
+    "category": "cafe",
+    "city": "Lahore",
+    "area": "Gulberg"
+  },
+  {
+    "id": "M02",
+    "name": "GlowHaus Salon & Spa",
+    "category": "salon",
+    "city": "Lahore",
+    "area": "DHA Phase 5"
+  },
+  {
+    "id": "M03",
+    "name": "Koyla & Spice BBQ",
+    "category": "restaurant",
+    "city": "Lahore",
+    "area": "MM Alam Road"
+  },
+  {
+    "id": "M04",
+    "name": "Roast Theory Coffee",
+    "category": "cafe",
+    "city": "Lahore",
+    "area": "Model Town"
+  },
+  {
+    "id": "M05",
+    "name": "Tandoor Terrace",
+    "category": "restaurant",
+    "city": "Lahore",
+    "area": "Johar Town"
+  },
+  {
+    "id": "M06",
+    "name": "IronPeak Fitness Club",
+    "category": "fitness",
+    "city": "Lahore",
+    "area": "DHA Phase 6"
+  },
+  {
+    "id": "M07",
+    "name": "Velvet Thread Boutique",
+    "category": "retail",
+    "city": "Lahore",
+    "area": "Gulberg"
+  },
+  {
+    "id": "M08",
+    "name": "Noor Beauty Lounge",
+    "category": "salon",
+    "city": "Karachi",
+    "area": "Clifton"
+  },
+  {
+    "id": "M09",
+    "name": "Buns & Brisket",
+    "category": "restaurant",
+    "city": "Karachi",
+    "area": "DHA Phase 6"
+  },
+  {
+    "id": "M10",
+    "name": "Karachi Bakehouse",
+    "category": "cafe",
+    "city": "Karachi",
+    "area": "Bahadurabad"
+  },
+  {
+    "id": "M11",
+    "name": "Khaas Craft Studio",
+    "category": "retail",
+    "city": "Karachi",
+    "area": "Zamzama"
+  },
+  {
+    "id": "M12",
+    "name": "Pulse Studio Gym",
+    "category": "fitness",
+    "city": "Karachi",
+    "area": "PECHS"
+  },
+  {
+    "id": "M13",
+    "name": "Desi Hearth Kitchen",
+    "category": "restaurant",
+    "city": "Islamabad",
+    "area": "F-6 Markaz"
+  },
+  {
+    "id": "M14",
+    "name": "Margalla Brew Bar",
+    "category": "cafe",
+    "city": "Islamabad",
+    "area": "F-7 Markaz"
+  },
+  {
+    "id": "M15",
+    "name": "Aura Men's Grooming",
+    "category": "salon",
+    "city": "Islamabad",
+    "area": "F-10 Markaz"
+  },
+  {
+    "id": "M16",
+    "name": "FlexZone Pilates",
+    "category": "fitness",
+    "city": "Islamabad",
+    "area": "E-7"
+  },
+  {
+    "id": "M17",
+    "name": "Zari Loom Retail",
+    "category": "retail",
+    "city": "Islamabad",
+    "area": "Blue Area"
+  },
+  {
+    "id": "M18",
+    "name": "Chaska Pizza Lab",
+    "category": "restaurant",
+    "city": "Lahore",
+    "area": "Bahria Town"
+  },
+  {
+    "id": "M19",
+    "name": "Saffron Patisserie",
+    "category": "cafe",
+    "city": "Lahore",
+    "area": "Cantt"
+  },
+  {
+    "id": "M20",
+    "name": "Serene Skin Clinic",
+    "category": "salon",
+    "city": "Lahore",
+    "area": "Gulberg"
+  }
+]
